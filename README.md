@@ -15,8 +15,6 @@
 
 📊 **Featured projects:**
 - 🌾 [Econometric Analysis Pipeline](https://github.com/yadz64448-beep/econometric-pipeline) — DID, Bartik IV, spatial panel models
-- ✉️ [晚安信笺 (Goodnight Letter)](https://yadz64448-beep.github.io/goodnight-letter/) — PWA with offline support & Canvas animation
+- ✉️ [晚安信笺 (Goodnight Letter)](https://github.com/yadz64448-beep/goodnight-letter) — PWA with offline support & Canvas animation
 
-🌐 **Portfolio:** [yadz64448-beep.github.io](https://yadz64448-beep.github.io/)
-
-📫 **Work with me:** yadz64448@gmail.com
+📫 **Work with me:** [Upwork](https://www.upwork.com/freelancers/~012728b3ae56cbad4a) · [Email](mailto:yadz64448@gmail.com)
